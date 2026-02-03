@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "215249800",
+    "project_id": "smartsave-sacco",
+    "storage_bucket": "smartsave-sacco.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:215249800:android:ee9f1dd78595ec67c9403d",
+        "android_client_info": {
+          "package_name": "com.shammah.smartsavesacco"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC5y3RilQDEdmsvjSJWmwG9G6oGjXA93yg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
